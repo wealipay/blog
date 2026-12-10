@@ -330,7 +330,7 @@ baiduPush: true
 
 # 音乐
 music:
-  on: true
+  on: false
   autoHide: true    # hide automaticaly
   server: tencent   # require music platform: netease, tencent, kugou, xiami, baidu
   type: playlist    # require song, playlist, album, search, artist
