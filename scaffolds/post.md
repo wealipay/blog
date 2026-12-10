@@ -2,6 +2,6 @@
 title: {{ title }}
 abbrlink: ""
 date: {{ date }}
-categories: 
+categories: gin项目源代码
 tags: 
 ---
