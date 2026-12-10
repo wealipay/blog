@@ -425,7 +425,7 @@ valine:
 # twikoo评论, 推荐
 # https://twikoo.js.org
 twikoo:
-  on: true
+  on: false
   envId: 'https://api.wealipay.top/' # 环境 ID，搭建教程：https://twikoo.js.org/backend.html
   lightGallery: false # 评论图片点击放大，注意启用了这个放大功能，就不要在twikoo的管理面板里面启用 '插件->使用简易图片点击放大效果', 否则会有两个放大效果
   js: https://cdn.bootcdn.net/ajax/libs/twikoo/1.6.31/twikoo.all.min.js
@@ -667,7 +667,7 @@ tag_plugins:
 # mermaid
 # see https://github.com/mermaid-js/mermaid
 mermaid:
-  on: true
+  on: false
   # built-in themes: default/forest/dark/neutral
   theme: default
   cdn: https://unpkg.com/mermaid/dist/mermaid.min.js
